@@ -1,0 +1,13 @@
+# Arduino build artifacts
+build/
+*.bin
+*.elf
+*.hex
+
+# Windows junk
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# VS Code settings (if used)
+.vscode/
